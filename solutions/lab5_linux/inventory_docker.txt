@@ -1,0 +1,336 @@
+=== Права запуска ===
+Формат отчёта: v5
+Права: пользователь из группы sudo, привилегированные команды выполняются через sudo
+
+=== Информация о хосте ===
+debian-comp
+
+=== Дата формирования ===
+Ср 23 дек 2026 08:52:43 MSK
+
+=== Пользователь ===
+myuser
+
+=== Кто в системе ===
+myuser   sshd         2026-12-23 02:49 (10.0.2.2)
+myuser   seat0        2026-12-22 19:42
+myuser   tty1         2026-12-22 19:42
+
+=== Текущий каталог ===
+/home/myuser
+
+=== Список файлов ===
+docker_lab5
+lab1-report.txt
+PASSPORT
+script31
+script32
+script32.log
+script_passport_v3_1.sh
+script_passport_v3.sh
+script_passport_v4.sh
+script_passport_v5.sh
+script_test_no_lvm.sh
+test_back.txt
+test_cp.txt
+wp_config
+отчёт5.txt
+отчёт.txt
+часть7
+
+=== Linux Kernel ===
+Linux
+6.12.107+deb13-arm64
+
+=== System Bits ===
+64
+
+=== OS Version ===
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+
+=== CPU Model ===
+нет данных
+
+=== CPU Frequency ===
+нет данных
+
+=== Logical Cores ===
+2
+
+=== CPU Cache ===
+нет данных
+
+=== RAM ===
+               total        used        free      shared  buff/cache   available
+Mem:           1,9Gi       1,4Gi        55Mi        23Mi       633Mi       568Mi
+Swap:          1,0Gi        99Mi       964Mi
+
+=== Motherboard ===
+Недоступно
+Недоступно
+
+=== BIOS ===
+Недоступно
+Недоступно
+
+=== PCI Devices ===
+00:00.0 VGA compatible controller: VMware SVGA II Adapter (Fusion)
+00:01.0 System peripheral: InnoTek Systemberatung GmbH VirtualBox Guest Service
+00:02.0 Audio device: Intel Corporation 82801FB/FBM/FR/FW/FRW (ICH6 Family) High Definition Audio Controller (rev 01)
+00:03.0 SCSI storage controller: Red Hat, Inc. Virtio 1.0 SCSI (rev 01)
+00:04.0 PCI bridge: Intel Corporation 82801 Mobile PCI Bridge (rev f2)
+00:06.0 USB controller: Intel Corporation 7 Series/C210 Series Chipset Family USB xHCI Host Controller
+00:08.0 Ethernet controller: Intel Corporation 82540EM Gigabit Ethernet Controller (rev 02)
+
+=== Пользователи ===
+lastlog2 читает базу последних входов. lslogins даёт сводку по учётным записям.
+Имя: root | UID: 0 | Группы: root
+  Последний вход: нет данных
+  Последняя смена пароля: Sep 15, 2026
+
+Имя: nobody | UID: 65534 | Группы: nogroup
+  Последний вход: нет данных
+  Последняя смена пароля: Sep 15, 2026
+
+Имя: myuser | UID: 1000 | Группы: myuser cdrom floppy sudo audio dip video plugdev users netdev
+  Последний вход: нет данных
+  Последняя смена пароля: Nov 11, 2026
+
+Имя: say-1 | UID: 1001 | Группы: say-1 sudo users
+  Последний вход: нет данных
+  Последняя смена пароля: Nov 18, 2026
+
+Имя: u1 | UID: 1002 | Группы: u1 project
+  Последний вход: нет данных
+  Последняя смена пароля: Nov 20, 2026
+
+Имя: u2 | UID: 1003 | Группы: u2 project
+  Последний вход: нет данных
+  Последняя смена пароля: Nov 21, 2026
+
+Имя: u3 | UID: 1004 | Группы: u3 project
+  Последний вход: нет данных
+  Последняя смена пароля: Nov 20, 2026
+
+Имя: u4 | UID: 1005 | Группы: u4 sec2read
+  Последний вход: нет данных
+  Последняя смена пароля: Nov 20, 2026
+
+Имя: u5 | UID: 1006 | Группы: u5 sec2read
+  Последний вход: нет данных
+  Последняя смена пароля: Nov 20, 2026
+
+
+=== Параметры sshd ===
+Глобальные параметры sshd. Правила Match зависят от подключения.
+permitrootlogin: no (явно задано: /etc/ssh/sshd_config:4)
+port: 22 (по умолчанию)
+logingracetime: 30 (явно задано: /etc/ssh/sshd_config:6)
+maxauthtries: 2 (явно задано: /etc/ssh/sshd_config:5)
+passwordauthentication: no (явно задано: /etc/ssh/sshd_config:1)
+pubkeyauthentication: yes (явно задано: /etc/ssh/sshd_config:3)
+
+=== Топ-5 процессов ===
+    PID    PPID USER                             %MEM COMMAND
+  26991   26965 999                              20.8 mysqld
+  24771     876 myuser                           19.6 /home/myuser/.vscode-server/bin/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/node --dns-result-order=ipv4first /home/myuser/.vscode-server/bin/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+    876     866 myuser                            6.3 /home/myuser/.vscode-server/bin/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/node /home/myuser/.vscode-server/bin/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/out/server-main.js --start-server --server-data-dir /home/myuser/.vscode-server --host=127.0.0.1 --accept-server-license-terms --enable-remote-auto-shutdown --port=0 --telemetry-level all --connection-token-file /home/myuser/.vscode-server/.5333c1dd678257d8b3d71cbd683e0923ad2d3d0d.token
+    987     876 myuser                            5.0 /home/myuser/.vscode-server/bin/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/node /home/myuser/.vscode-server/bin/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/out/bootstrap-fork --type=agentHost --logsPath /home/myuser/.vscode-server/data/logs/20261222T194258 --user-data-dir /home/myuser/.vscode-server/data --telemetry-level all
+  15618       1 root                              3.9 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+
+=== Подозрительные учётные записи ===
+Пользователи с пустым паролем в /etc/shadow:
+Не найдены.
+Пользователи с UID 0, кроме root:
+Не найдены.
+
+=== Файлы с suid ===
+/usr/bin/chsh
+/usr/bin/newgrp
+/usr/bin/gpasswd
+/usr/bin/chfn
+/usr/bin/umount
+/usr/bin/passwd
+/usr/bin/sudo
+/usr/bin/mount
+/usr/bin/su
+
+=== Диски ===
+Устройство | Объём | Размер сектора (байт) | Количество секторов по 512 байт | Модель
+/dev/sda | 20G | 512 | 41943040 | HARDDISK
+/dev/sdb | 2G | 512 | 4194304 | HARDDISK
+/dev/sdc | 2G | 512 | 4194304 | HARDDISK
+/dev/sdd | 2G | 512 | 4194304 | HARDDISK
+/dev/sde | 2G | 512 | 4194304 | HARDDISK
+/dev/sdf | 2G | 512 | 4194304 | HARDDISK
+/dev/sdg | 2G | 512 | 4194304 | HARDDISK
+/dev/sdh | 2G | 512 | 4194304 | HARDDISK
+/dev/sdi | 2G | 512 | 4194304 | HARDDISK
+
+=== Разделы ===
+Раздел | Родительский диск | Размер | Таблица разделов | PARTUUID
+/dev/sda1 | /dev/sda | 16M | gpt | 39bb6fab-7970-4ebd-b881-2466e0351fe3
+/dev/sda2 | /dev/sda | 967M | gpt | bb23d377-5326-411c-989c-fb94f878e6aa
+/dev/sda3 | /dev/sda | 18G | gpt | 90a18591-68f0-49b2-9828-2abfcba1b99f
+/dev/sda4 | /dev/sda | 1G | gpt | 921416fc-4899-4034-87ef-04564ef7fd17
+/dev/sdb1 | /dev/sdb | 2G | gpt | f4baa0cc-d918-4bb2-8f21-9e97b98a1a2d
+/dev/sdc1 | /dev/sdc | 2G | gpt | bbdd7f62-884c-4ca6-99bf-4f6667489945
+/dev/sdd1 | /dev/sdd | 2G | gpt | 96817a8a-ade4-40e0-b01b-ed0c20f8cb09
+/dev/sde1 | /dev/sde | 2G | gpt | 24043262-8557-4064-a49a-90e996467b82
+/dev/sdf1 | /dev/sdf | 2G | gpt | 1efc2399-588e-45b7-8061-b69fe1a064e6
+/dev/sdg1 | /dev/sdg | 2G | gpt | 0bfd6e9b-3665-4272-bf58-55325c9e0f6b
+/dev/sdh1 | /dev/sdh | 2G | gpt | a76c765e-ebb0-44fc-a2aa-3918bd2f8d8b
+/dev/sdi1 | /dev/sdi | 2G | gpt | 2510f2b3-d3b4-4333-9635-596507eb8918
+
+=== Файловые системы ===
+Устройство | Тип ФС | UUID | Метка | Размер ФС | Занято | Использование
+/dev/sda1 | — | — | — | — | — | —
+/dev/sda2 | vfat | 7E9D-FE2D | — | Size | Used | Use%
+/dev/sda3 | ext4 | 090ca9da-ad60-40cf-b587-a4cf02e11147 | — | Size | Used | Use%
+/dev/sda4 | swap | 4d2fa4df-35d5-4f1e-a956-029acaa762d9 | — | — | — | —
+/dev/sdb1 | ext4 | e3a99d27-01ab-427a-b0d6-987b0606ca7d | — | — | — | —
+/dev/sdc1 | LVM2_member | fWJmIC-WNJF-W1jH-bBHd-iGU3-Td0g-Kat0JA | — | — | — | —
+/dev/sdd1 | LVM2_member | HiAYmg-Oroj-l8XP-2txy-3Pkg-vd5L-90oqbr | — | — | — | —
+/dev/sde1 | LVM2_member | dYTZlH-WT2s-Y2hU-o8a8-3t1s-ucoa-ryLqJU | — | — | — | —
+/dev/sdf1 | LVM2_member | pfbVDo-qfnW-H9NQ-QCep-cQqP-Iv0W-1hNW0W | — | — | — | —
+/dev/sdg1 | LVM2_member | 9eDKE5-sXt6-pzl1-MKMF-AXZf-gj34-cQR9jF | — | — | — | —
+/dev/sdh1 | LVM2_member | KP0vFY-ReWn-Qc26-UuGq-XPfM-s2Bu-XSKfnl | — | — | — | —
+/dev/sdi1 | LVM2_member | daNfeD-nXw9-f6tz-Tvo1-tVYP-y1jt-b9MfR2 | — | — | — | —
+/dev/mapper/gr02-lv_stripe | ext4 | 8e88c310-f4c1-4f7f-95ba-2c81991c1a85 | — | Size | Used | Use%
+/dev/mapper/gr01-lv_linear | ext4 | 75bcb7e2-42a0-4132-a84d-f620be3982d8 | — | Size | Used | Use%
+/dev/mapper/gr03-lv_mirror_rimage_1 | ext4 | dac49f36-2543-44c4-bedb-1778a1eade61 | — | — | — | —
+/dev/mapper/gr03-lv_mirror | ext4 | dac49f36-2543-44c4-bedb-1778a1eade61 | — | Size | Used | Use%
+/dev/mapper/gr03-lv_mirror_rimage_0 | ext4 | dac49f36-2543-44c4-bedb-1778a1eade61 | — | — | — | —
+
+Дополнительная информация lsblk -f:
+NAME                        FSTYPE      FSVER    LABEL UUID                                   FSAVAIL FSUSE% MOUNTPOINTS
+sda                                                                                                          
+|-sda1                                                                                                       
+|-sda2                      vfat        FAT16          7E9D-FE2D                               957.1M     1% /boot/efi
+|-sda3                      ext4        1.0            090ca9da-ad60-40cf-b587-a4cf02e11147      8.6G    46% /
+`-sda4                      swap        1              4d2fa4df-35d5-4f1e-a956-029acaa762d9                  [SWAP]
+sdb                                                                                                          
+`-sdb1                      ext4        1.0            e3a99d27-01ab-427a-b0d6-987b0606ca7d                  
+sdc                                                                                                          
+`-sdc1                      LVM2_member LVM2 001       fWJmIC-WNJF-W1jH-bBHd-iGU3-Td0g-Kat0JA                
+  `-gr01-lv_linear          ext4        1.0            75bcb7e2-42a0-4132-a84d-f620be3982d8      3.7G     0% /mnt/vol1
+sdd                                                                                                          
+`-sdd1                      LVM2_member LVM2 001       HiAYmg-Oroj-l8XP-2txy-3Pkg-vd5L-90oqbr                
+  `-gr02-lv_stripe          ext4        1.0            8e88c310-f4c1-4f7f-95ba-2c81991c1a85      3.6G     0% /mnt/vol2
+sde                                                                                                          
+`-sde1                      LVM2_member LVM2 001       dYTZlH-WT2s-Y2hU-o8a8-3t1s-ucoa-ryLqJU                
+  `-gr01-lv_linear          ext4        1.0            75bcb7e2-42a0-4132-a84d-f620be3982d8      3.7G     0% /mnt/vol1
+sdf                                                                                                          
+`-sdf1                      LVM2_member LVM2 001       pfbVDo-qfnW-H9NQ-QCep-cQqP-Iv0W-1hNW0W                
+  `-gr02-lv_stripe          ext4        1.0            8e88c310-f4c1-4f7f-95ba-2c81991c1a85      3.6G     0% /mnt/vol2
+sdg                                                                                                          
+`-sdg1                      LVM2_member LVM2 001       9eDKE5-sXt6-pzl1-MKMF-AXZf-gj34-cQR9jF                
+  `-gr01-lv_linear          ext4        1.0            75bcb7e2-42a0-4132-a84d-f620be3982d8      3.7G     0% /mnt/vol1
+sdh                                                                                                          
+`-sdh1                      LVM2_member LVM2 001       KP0vFY-ReWn-Qc26-UuGq-XPfM-s2Bu-XSKfnl                
+  |-gr03-lv_mirror_rmeta_0                                                                                   
+  | `-gr03-lv_mirror        ext4        1.0            dac49f36-2543-44c4-bedb-1778a1eade61    905.9M     0% /mnt/vol3
+  |                                                                                                          /mnt/vol3
+  `-gr03-lv_mirror_rimage_0                                                                                  
+    `-gr03-lv_mirror        ext4        1.0            dac49f36-2543-44c4-bedb-1778a1eade61    905.9M     0% /mnt/vol3
+                                                                                                             /mnt/vol3
+sdi                                                                                                          
+`-sdi1                      LVM2_member LVM2 001       daNfeD-nXw9-f6tz-Tvo1-tVYP-y1jt-b9MfR2                
+  |-gr03-lv_mirror_rmeta_1                                                                                   
+  | `-gr03-lv_mirror        ext4        1.0            dac49f36-2543-44c4-bedb-1778a1eade61    905.9M     0% /mnt/vol3
+  |                                                                                                          /mnt/vol3
+  `-gr03-lv_mirror_rimage_1                                                                                  
+    `-gr03-lv_mirror        ext4        1.0            dac49f36-2543-44c4-bedb-1778a1eade61    905.9M     0% /mnt/vol3
+                                                                                                             /mnt/vol3
+sr0                                                                                                          
+
+Использование пространства df -hT:
+Filesystem                 Type      Size  Used Avail Use% Mounted on
+udev                       devtmpfs  931M     0  931M   0% /dev
+tmpfs                      tmpfs     197M  920K  196M   1% /run
+/dev/sda3                  ext4       18G  8.0G  8.7G  49% /
+tmpfs                      tmpfs     983M     0  983M   0% /dev/shm
+efivarfs                   efivarfs  256K   43K  214K  17% /sys/firmware/efi/efivars
+tmpfs                      tmpfs     5.0M     0  5.0M   0% /run/lock
+tmpfs                      tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs                      tmpfs     983M  8.0K  983M   1% /tmp
+/dev/sda2                  vfat      967M  9.6M  958M   1% /boot/efi
+/dev/mapper/gr01-lv_linear ext4      3.9G  804K  3.7G   1% /mnt/vol1
+/dev/mapper/gr02-lv_stripe ext4      3.9G  1.1M  3.7G   1% /mnt/vol2
+tmpfs                      tmpfs     1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                      tmpfs     197M  8.0K  197M   1% /run/user/1000
+/dev/mapper/gr03-lv_mirror ext4      974M  284K  906M   1% /mnt/vol3
+
+=== Точки монтирования ===
+Источник | Точка монтирования | Тип ФС | Опции
+/dev/sda3 | / | ext4 | rw,relatime,errors=remount-ro
+/dev/sda2 | /boot/efi | vfat | rw,relatime,fmask=0077,dmask=0077,codepage=437,iocharset=ascii,shortname=mixed,utf8,errors=remount-ro
+/dev/mapper/gr01-lv_linear | /mnt/vol1 | ext4 | rw,relatime
+/dev/mapper/gr02-lv_stripe | /mnt/vol2 | ext4 | rw,relatime,stripe=32
+/dev/mapper/gr03-lv_mirror | /mnt/vol3 | ext4 | rw,relatime
+/dev/mapper/gr03-lv_mirror | /mnt/vol3 | ext4 | rw,relatime
+
+Сверка с /etc/fstab:
+Источник | Точка монтирования | Тип ФС | Состояние
+/dev/sda3 | / | ext4 | Смонтировано
+/dev/sda2 | /boot/efi | vfat | Смонтировано
+/dev/sr0 | /media/cdrom0 | udf,iso9660 | НЕ СМОНТИРОВАНО
+/dev/mapper/gr01-lv_linear | /mnt/vol1 | ext4 | Смонтировано
+/dev/mapper/gr02-lv_stripe | /mnt/vol2 | ext4 | Смонтировано
+/dev/mapper/gr03-lv_mirror | /mnt/vol3 | ext4 | Смонтировано
+
+=== LVM ===
+Физические тома (PV)
+PV | VG | Размер | Свободно
+  /dev/sdc1 | gr01 | <2.00g | 0 
+  /dev/sdd1 | gr02 | <2.00g | 0 
+  /dev/sde1 | gr01 | <2.00g | 0 
+  /dev/sdf1 | gr02 | <2.00g | 0 
+  /dev/sdg1 | gr01 | <2.00g | <1.99g
+  /dev/sdh1 | gr03 | <2.00g | 1016.00m
+  /dev/sdi1 | gr03 | <2.00g | 1016.00m
+
+Группы томов (VG)
+VG | Количество PV | Количество LV | Размер | Свободно
+  gr01 | 3 | 1 | <5.99g | <1.99g
+  gr02 | 2 | 1 | 3.99g | 0 
+  gr03 | 2 | 1 | 3.99g | 1.98g
+
+Логические тома (LV)
+LV | VG | Размер | Атрибуты
+  lv_linear | gr01 | 4.00g | -wi-ao----
+  lv_stripe | gr02 | 3.99g | -wi-ao----
+  lv_mirror | gr03 | 1.00g | rwi-aor---
+
+Типы отображения и используемые устройства
+LV | VG | Тип отображения | Устройства
+  lv_linear | gr01 | linear | /dev/sdc1(0)
+  lv_linear | gr01 | linear | /dev/sde1(0)
+  lv_linear | gr01 | linear | /dev/sdg1(0)
+  lv_stripe | gr02 | striped | /dev/sdf1(0),/dev/sdd1(0)
+  lv_mirror | gr03 | raid1 | lv_mirror_rimage_0(0),lv_mirror_rimage_1(0)
+  [lv_mirror_rimage_0] | gr03 | linear | /dev/sdh1(1)
+  [lv_mirror_rimage_1] | gr03 | linear | /dev/sdi1(1)
+  [lv_mirror_rmeta_0] | gr03 | linear | /dev/sdh1(0)
+  [lv_mirror_rmeta_1] | gr03 | linear | /dev/sdi1(0)
+
+=== Docker ===
+Служба Docker запущена
+
+Версия клиента: 29.10.2
+Версия сервера: 29.10.2
+
+Образы Docker
+REPOSITORY	TAG	IMAGE ID	SIZE
+my-ubuntu	1.0	f179e647ecf3	143MB
+nginx	latest	d7651a0bea49	262MB
+mysql	8.0	7dcddc01f13b	1.09GB
+hello-world	latest	8c1bdbe92e92	22.6kB
+wordpress	6.8-php8.3-apache	30bff39330d1	1.06GB
+ubuntu	latest	a8417def3fc3	181MB
+
+Запущенные контейнеры
+CONTAINER ID	NAME	IMAGE	STATUS	PORTS
+6e84de23e137	wp_web	wordpress:6.8-php8.3-apache	Up 24 minutes	0.0.0.0:8080->80/tcp, [::]:8080->80/tcp
+0c141519b6f0	wp_db	mysql:8.0	Up 25 minutes	3306/tcp, 33060/tcp
+
